@@ -1,22 +1,13 @@
-# Day05 Project - Currency Converter
+# Day05 — Конвертер валют
 
-Простой конвертер валют USD <-> EUR.
+Простой конвертер USD <-> EUR на основе API https://api.exchangerate.host/convert
 
-## Установка и запуск
-
-Откройте **PowerShell** и выполните команды:
-
-```powershell
-# Клонируем репозиторий (после push)
-git clone https://github.com/MuslimUfa/day05_project.git
-cd day05_project
-
-# Установка зависимостей и создание окружения
-./install_requirements.ps1
-
-# Активация окружения
-.\.venv\Scripts\Activate.ps1
-
-# Запуск программы
+## Запуск локально
+```bash
 python main.py
+```
+
+## Установка зависимостей
+```bash
+pip install -r requirements.txt
 ```
